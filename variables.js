@@ -19,3 +19,6 @@ occupation : "IT Engineer"
 console.log(obj.name=766)
 
 console.log(obj)
+
+
+console.log("I am mohan");
