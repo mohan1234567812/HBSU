@@ -4,3 +4,6 @@ test('Launch the application', async)
 
 
 console.log("branch created")
+
+
+console.log("created new branch")
